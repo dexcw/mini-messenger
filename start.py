@@ -1,3 +1,4 @@
-from app.auth import main
+import asyncio
+from app.client import *
 
 main()

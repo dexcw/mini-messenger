@@ -2,10 +2,10 @@
 
 - This project is currently in development (WIP)
 
-# Update
+# Updates
 
 - Added registration and login system (`app/auth.py`)
-- Added SQLite database with a default user (`app/database.py` and `data/users.db`)
+- Finished SQLite database with a default user (`app/database.py` and `data/users.db`)
 
 # Future update
 

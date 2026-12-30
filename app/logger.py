@@ -1,7 +1,9 @@
+# Logger
+
 from datetime import datetime
 from pathlib import Path
 
-def logs(actn):
+def logs(actn): # actn mean action
     log_path = Path(__file__).resolve().parent.parent / "logs" / "server.log"
     now = datetime.now().strftime("%H:%M:%S")
     log = [now, actn]
