@@ -2,7 +2,10 @@
 
 import asyncio
 import websockets
-from app.logger import logs
+try:
+    from app.logger import logs
+except ModuleNotFoundError:
+    from logger import logs
 
 clients = set()
 
