@@ -53,9 +53,9 @@ def reg_or_log():
             print("Only REG or LOG.")
 
 def main_auth():
-    return reg_or_log() 
-    # create_table() # Uncomment this for create table(if not exists)
-    # create_user("Admin", 1) # Uncomment this for create new admin
+    # return reg_or_log() 
+    create_table() # Uncomment this for create table(if not exists)
+    create_user("Admin", 1) # Uncomment this for create new admin
 if __name__ == "__main__":
     main_auth()
 

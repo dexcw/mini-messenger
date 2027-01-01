@@ -1,4 +1,4 @@
 import asyncio
-from app.client import *
+from app.client import main_client
 
-main()
+main_client()

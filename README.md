@@ -6,11 +6,32 @@
 
 - Added registration and login system (`app/auth.py`)
 - Finished SQLite database with a default user (`app/database.py` and `data/users.db`)
+- Added connect to server(`app/client.py`) and set up handler(`app/server.py`)
+
 
 # Future update
 
-- In the future, app/server.py will be completed with custom port selection. 
+- In the future, app/server.py and app/client.py will be completed.
 
 # How to use
 
-- Right now, the project is in development, but you can test this by running `python3 start.py`. 
+- Right now, the project is in development, but you can test this by running:
+
+``` bash
+# you need git and python
+
+# first terminal:
+git clone https://github.com/dexcw/mini-messenger/
+cd mini-messenger
+pip install -r requirements.txt
+python3 app/server.py
+
+# second terminal:
+cd mini-messenger
+python3 start.py
+
+```
+
+# Meow
+
+- Meow.

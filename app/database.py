@@ -115,7 +115,6 @@ def delete_friend(friend, username):
         print("You aren't still still in friends")
         db.close()
 
-
 def add_friend(friend, username):
     if friend == username:
         print("You cant add yourself to friends")
@@ -136,11 +135,11 @@ def add_friend(friend, username):
         db.close()
         return
 
-    if user_friends[0] != None:
+    if user_friends[0]:
         list_friends = user_friends[0].split(", ")
     else: 
         list_friends = []
-    if my_friends[0] != None:
+    if my_friends[0]:
         my_list_friends = my_friends[0].split(", ")
     else:
         my_list_friends = []
@@ -161,3 +160,5 @@ def add_friend(friend, username):
     else:
         print("You are still in friends")
         db.close()
+
+# Meow
