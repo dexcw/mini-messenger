@@ -2,24 +2,29 @@
 
 - This project is currently in development (WIP)
 
-# Updates
+## Updates
 
 - Added registration and login system (`app/auth.py`)
 - Finished SQLite database with a default user (`app/database.py` and `data/users.db`)
 - Added connect to server(`app/client.py`) and set up handler(`app/server.py`)
 
 
-# Future update
+## Future update
 
 - In the future, app/server.py and app/client.py will be completed.
 
-# How to use
+## How to use
 
-- Right now, the project is in development, but you can test this by running:
+- Right now, the project is in development, but you can test it locally.
 
-``` bash
-# you need git and python
+## Requirements
 
+- **Python 3.11+** (required for the latest `websockets` version)
+- **Git**
+
+
+## Setup and run
+```bash
 # first terminal:
 git clone https://github.com/dexcw/mini-messenger/
 cd mini-messenger
@@ -29,7 +34,6 @@ python3 app/server.py
 # second terminal:
 cd mini-messenger
 python3 start.py
-
 ```
 
 # Meow
